@@ -1,0 +1,35 @@
+# Scrapy 爬虫服务依赖
+
+# 核心框架
+Scrapy==2.11.0
+
+# 分布式支持
+scrapy-redis==0.7.3
+redis==5.0.1
+
+# 数据存储
+pymongo==4.6.0
+
+# HTTP 请求
+requests==2.31.0
+aiohttp==3.9.1
+
+# 数据处理
+itemadapter==0.8.0
+w3lib==2.1.2
+
+# 工具库
+python-dateutil==2.8.2
+
+# 日志
+loguru==0.7.2
+
+# 配置管理
+python-dotenv==1.0.0
+
+# 可选：Selenium 支持（用于动态网页）
+# selenium==4.15.2
+# webdriver-manager==4.0.1
+
+# 可选：Playwright 支持（用于复杂动态网页）
+# playwright==1.40.0
