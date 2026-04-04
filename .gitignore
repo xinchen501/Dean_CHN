@@ -1,0 +1,51 @@
+```gitignore
+# Compiled Java classes
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.ENV.*
+requirements-local.txt
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Scrapy
+scrapy.cfg.bak
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+```
